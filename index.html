@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Frontend Project</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #2b62bb;
+            padding: 20px;
+        }
+
+        .box {
+            background: rgb(235, 178, 8);
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+            border-radius: 75px;
+            border: 1px solid #cd12e2;
+            text-align: center;
+        }
+
+        .option {
+            margin: 8px 0;
+        }
+
+        .hide {
+            display: none;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin-top: 15px;
+        }
+
+        #infoBox {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            background: rgb(242, 240, 123);
+            border: 1px solid #111111;
+            padding: 15px;
+            border-radius: 5px;
+            width: 220px;
+            font-size: 14px;
+            box-shadow: 0px 0px 5px #7c15dd;
+        }
+    </style>
+</head>
+<body>
+
+<div id="infoBox">
+
+    <b>Your Name:</b> Tejas Shiv Dahiya <br>
+    <b>University:</b> GLA University <br>
+    <b>Roll No.:</b> 22515500093
+</div>
+
+<div id="startBox" class="box">
+    <h2>Welcome To Frontend Quiz</h2>
+    <p> • Total Questions: 15 <br>
+        • 1 Question at a time <br>
+        • No negative marking <br>
+        • Try to score maximum</p>
+    <button id="startBtn">Start Quiz</button>
+</div>
+
+<div id="quizBox" class="box hide">
+    <h3 id="questionText"></h3>
+    <div id="optionsArea"></div>
+
+    <button id="prevBtn">Previous</button>
+    <button id="nextBtn">Next</button>
+    <button id="submitBtn" class="hide">Submit</button>
+</div>
+
+<div id="resultBox" class="box hide">
+    <h2>Your Results</h2>
+
+    <p>Total Questions: <span id="totalQ"></span></p>
+    <p>Attempted: <span id="attemptedQ"></span></p>
+    <p>Correct: <span id="correctQ"></span></p>
+    <p>Wrong: <span id="wrongQ"></span></p>
+
+    <h3>Answer Review</h3>
+    <div id="reviewArea"></div>
+
+    <button id="restartBtn">Restart</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
